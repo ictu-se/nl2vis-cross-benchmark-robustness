@@ -1,0 +1,23 @@
+benchmark,family,models,evaluated_rows,mean_primary_score_pct
+FaithBench schema-diversity,DeepSeek,1,300,91.2
+FaithBench schema-diversity,Gemma,1,300,78.5
+FaithBench schema-diversity,Llama,1,300,84.96
+FaithBench schema-diversity,Phi,1,300,79.18
+FaithBench schema-diversity,Qwen,1,300,84.04
+QuantumVisBench,Qwen,4,1296,34.72
+Temporal-statistical NL2Vis,Gemma,1,1200,3.75
+Temporal-statistical NL2Vis,Granite,1,60,0.0
+Temporal-statistical NL2Vis,Llama,1,1200,33.0
+Temporal-statistical NL2Vis,Mistral,1,1200,3.25
+Temporal-statistical NL2Vis,Phi,1,240,0.0
+Temporal-statistical NL2Vis,Qwen,2,300,0.84
+nvbench,Gemma,1,500,42.4
+nvbench,Granite,1,500,23.4
+nvbench,Llama,1,500,28.6
+nvbench,Phi,1,500,13.6
+nvbench,Qwen,1,500,23.6
+viseval,Gemma,1,500,33.6
+viseval,Granite,1,500,23.2
+viseval,Llama,1,500,25.0
+viseval,Phi,1,500,12.0
+viseval,Qwen,1,500,21.0

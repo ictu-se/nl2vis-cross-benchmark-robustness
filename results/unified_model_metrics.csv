@@ -1,0 +1,27 @@
+benchmark,domain,source_file,model,family,n,primary_score_pct,json_valid_pct,execution_pct,grounding_pct,decision_pct,render_ok_pct,false_plot_pct,over_refusal_pct
+FaithBench schema-diversity,multilingual faithfulness,data_benchmarks\benchmark\faithbench\results\schema_diversity_stress_20260618_full\summary_by_model_method.csv,deepseek-coder:6.7b,DeepSeek,300,91.198,100.0,95.8,95.511,100.0,93.0,0.0,0.0
+FaithBench schema-diversity,multilingual faithfulness,data_benchmarks\benchmark\faithbench\results\schema_diversity_stress_20260618_full\summary_by_model_method.csv,gemma3:4b,Gemma,300,78.502,100.0,83.417,83.382,95.0,80.667,0.0,0.0
+FaithBench schema-diversity,multilingual faithfulness,data_benchmarks\benchmark\faithbench\results\schema_diversity_stress_20260618_full\summary_by_model_method.csv,llama3.2:3b,Llama,300,84.96,100.0,100.0,88.4,100.0,100.0,0.0,0.0
+FaithBench schema-diversity,multilingual faithfulness,data_benchmarks\benchmark\faithbench\results\schema_diversity_stress_20260618_full\summary_by_model_method.csv,phi3:mini,Phi,300,79.182,100.0,80.183,82.022,92.333,72.0,0.0,0.0
+FaithBench schema-diversity,multilingual faithfulness,data_benchmarks\benchmark\faithbench\results\schema_diversity_stress_20260618_full\summary_by_model_method.csv,qwen3:4b,Qwen,300,84.035,100.0,88.917,90.311,100.0,86.667,0.0,0.0
+Temporal-statistical NL2Vis,temporal/statistical intent,manuscripts\08_temporal_statistical_intent_nl2vis\reports\cross_family_summary.csv,codegemma:7b,Gemma,1200,3.75,100.0,,,,,17.33,0.0
+Temporal-statistical NL2Vis,temporal/statistical intent,manuscripts\08_temporal_statistical_intent_nl2vis\reports\cross_family_summary.csv,granite-code:8b,Granite,60,0.0,100.0,,,,,13.33,10.0
+Temporal-statistical NL2Vis,temporal/statistical intent,manuscripts\08_temporal_statistical_intent_nl2vis\reports\cross_family_summary.csv,llama3.2:3b,Llama,1200,33.0,100.0,,,,,12.58,0.0
+Temporal-statistical NL2Vis,temporal/statistical intent,manuscripts\08_temporal_statistical_intent_nl2vis\reports\cross_family_summary.csv,mistral-small:24b,Mistral,1200,3.25,99.92,,,,,0.0,15.42
+Temporal-statistical NL2Vis,temporal/statistical intent,manuscripts\08_temporal_statistical_intent_nl2vis\reports\cross_family_summary.csv,phi3.5:latest,Phi,240,0.0,99.58,,,,,12.5,0.0
+Temporal-statistical NL2Vis,temporal/statistical intent,manuscripts\08_temporal_statistical_intent_nl2vis\reports\cross_family_summary.csv,qwen2.5:3b,Qwen,240,0.0,100.0,,,,,15.83,0.0
+Temporal-statistical NL2Vis,temporal/statistical intent,manuscripts\08_temporal_statistical_intent_nl2vis\reports\cross_family_summary.csv,qwen2.5:7b,Qwen,60,1.67,100.0,,,,,15.0,0.0
+QuantumVisBench,quantum software engineering,manuscripts\10_quantumvisbench_qse_nl2vis\results\v2_expanded_final_20260625\ollama_smoke_20260625_221806_summary.json,qwen2.5:7b,Qwen,324,30.864,99.383,,,,,,
+QuantumVisBench,quantum software engineering,manuscripts\10_quantumvisbench_qse_nl2vis\results\v2_expanded_final_20260625\ollama_smoke_20260625_221806_summary.json,qwen2.5-coder:7b,Qwen,324,31.79,98.765,,,,,,
+QuantumVisBench,quantum software engineering,manuscripts\10_quantumvisbench_qse_nl2vis\results\v2_expanded_final_20260625\ollama_smoke_20260625_221806_summary.json,qwen3:8b,Qwen,324,37.037,100.0,,,,,,
+QuantumVisBench,quantum software engineering,manuscripts\10_quantumvisbench_qse_nl2vis\results\v2_expanded_final_20260625\ollama_smoke_20260625_221806_summary.json,qwen3:14b,Qwen,324,39.198,100.0,,,,,,
+nvbench,relational NL2Vis,results\nvbench_viseval_scaled500_20260628\summary_by_model.csv,codegemma:7b,Gemma,500,42.4,100.0,,,,,,
+nvbench,relational NL2Vis,results\nvbench_viseval_scaled500_20260628\summary_by_model.csv,granite3.1-dense:2b,Granite,500,23.4,99.4,,,,,,
+nvbench,relational NL2Vis,results\nvbench_viseval_scaled500_20260628\summary_by_model.csv,llama3.2:3b,Llama,500,28.6,99.2,,,,,,
+nvbench,relational NL2Vis,results\nvbench_viseval_scaled500_20260628\summary_by_model.csv,phi3.5:latest,Phi,500,13.6,91.8,,,,,,
+nvbench,relational NL2Vis,results\nvbench_viseval_scaled500_20260628\summary_by_model.csv,qwen2.5:3b,Qwen,500,23.6,100.0,,,,,,
+viseval,relational NL2Vis,results\nvbench_viseval_scaled500_20260628\summary_by_model.csv,codegemma:7b,Gemma,500,33.6,99.8,,,,,,
+viseval,relational NL2Vis,results\nvbench_viseval_scaled500_20260628\summary_by_model.csv,granite3.1-dense:2b,Granite,500,23.2,99.8,,,,,,
+viseval,relational NL2Vis,results\nvbench_viseval_scaled500_20260628\summary_by_model.csv,llama3.2:3b,Llama,500,25.0,99.4,,,,,,
+viseval,relational NL2Vis,results\nvbench_viseval_scaled500_20260628\summary_by_model.csv,phi3.5:latest,Phi,500,12.0,91.2,,,,,,
+viseval,relational NL2Vis,results\nvbench_viseval_scaled500_20260628\summary_by_model.csv,qwen2.5:3b,Qwen,500,21.0,99.8,,,,,,

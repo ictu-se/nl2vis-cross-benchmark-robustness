@@ -1,0 +1,11 @@
+benchmark,model,family,n,json_valid_pct,chart_match_pct,field_pair_match_pct,full_match_pct,chart_field_gap_pct
+nvbench,codegemma:7b,codegemma,500,100.0,90.6,45.6,42.4,45.0
+nvbench,granite3.1-dense:2b,granite3.1,500,99.4,92.4,24.8,23.4,67.6
+nvbench,llama3.2:3b,llama3.2,500,99.2,93.4,30.8,28.6,62.6
+nvbench,phi3.5:latest,phi3.5,500,91.8,80.8,15.0,13.6,65.8
+nvbench,qwen2.5:3b,qwen2.5,500,100.0,92.0,25.6,23.6,66.4
+viseval,codegemma:7b,codegemma,500,99.8,95.6,35.0,33.6,60.6
+viseval,granite3.1-dense:2b,granite3.1,500,99.8,96.8,23.8,23.2,73.0
+viseval,llama3.2:3b,llama3.2,500,99.4,97.0,25.0,25.0,72.0
+viseval,phi3.5:latest,phi3.5,500,91.2,83.6,12.8,12.0,70.8
+viseval,qwen2.5:3b,qwen2.5,500,99.8,96.0,21.6,21.0,74.4

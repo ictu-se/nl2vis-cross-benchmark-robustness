@@ -1,0 +1,13 @@
+{
+  "run_id": "nvbench_viseval_scaled200_20260627",
+  "models": [
+    "qwen2.5:3b",
+    "llama3.2:3b",
+    "phi3.5:latest",
+    "codegemma:7b",
+    "granite3.1-dense:2b"
+  ],
+  "sample_size_per_benchmark": 200,
+  "rows": 2000,
+  "completed_before_resume": 0
+}

@@ -1,0 +1,34 @@
+{
+  "seed": 12012,
+  "ollama_url": "http://127.0.0.1:11434/api/generate",
+  "generation_options": {
+    "temperature": 0,
+    "num_predict": 220,
+    "timeout_seconds": 90
+  },
+  "models": [
+    "qwen2.5:3b",
+    "llama3.2:3b",
+    "phi3.5:latest",
+    "codegemma:7b",
+    "granite3.1-dense:2b"
+  ],
+  "benchmarks": {
+    "nvbench": "data_benchmarks/datasets/nvBench/NVBench.json",
+    "viseval": "data_benchmarks/datasets/VisEval/dataset/visEval_dataset/visEval.json"
+  },
+  "runs": {
+    "compact_scaled500": {
+      "script": "scripts/run_nvbench_viseval_smoke.py",
+      "sample_size": 500,
+      "run_id": "nvbench_viseval_scaled500_20260628",
+      "expected_outputs": 5000
+    },
+    "candidate_ablation100": {
+      "script": "scripts/run_schema_candidate_ablation.py",
+      "sample_size": 100,
+      "run_id": "nvbench_viseval_candidate_ablation100_20260628",
+      "expected_outputs": 1000
+    }
+  }
+}

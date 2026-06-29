@@ -1,0 +1,11 @@
+benchmark,model,family,n,json_valid_pct,chart_match_pct,field_pair_match_pct,full_match_pct,mean_elapsed_sec,wrong_chart_type_n,wrong_field_n,invalid_json_n
+nvbench,codegemma:7b,codegemma,20,100.0,90.0,50.0,45.0,1.37,2,10,0
+nvbench,deepseek-r1:1.5b,deepseek,20,0.0,0.0,0.0,0.0,1.442,0,0,20
+nvbench,llama3.2:3b,llama3.2,20,100.0,80.0,35.0,25.0,0.423,4,13,0
+nvbench,phi3.5:latest,phi3.5,20,95.0,85.0,10.0,5.0,0.799,2,17,1
+nvbench,qwen2.5:3b,qwen2.5,20,100.0,70.0,30.0,30.0,0.623,6,14,0
+viseval,codegemma:7b,codegemma,20,100.0,95.0,30.0,25.0,0.973,1,14,0
+viseval,deepseek-r1:1.5b,deepseek,20,0.0,0.0,0.0,0.0,1.028,0,0,20
+viseval,llama3.2:3b,llama3.2,20,100.0,80.0,15.0,15.0,0.451,4,17,0
+viseval,phi3.5:latest,phi3.5,20,100.0,85.0,15.0,15.0,0.642,3,17,0
+viseval,qwen2.5:3b,qwen2.5,20,100.0,65.0,20.0,15.0,0.418,7,16,0

@@ -1,0 +1,41 @@
+benchmark,hardness,model,n,chart_match_pct,field_pair_match_pct,full_match_pct
+nvbench,Easy,codegemma:7b,91,94.51,50.55,48.35
+nvbench,Easy,granite3.1-dense:2b,91,95.6,27.47,27.47
+nvbench,Easy,llama3.2:3b,91,94.51,41.76,39.56
+nvbench,Easy,phi3.5:latest,91,82.42,21.98,20.88
+nvbench,Easy,qwen2.5:3b,91,95.6,23.08,23.08
+nvbench,Extra Hard,codegemma:7b,78,84.62,41.03,34.62
+nvbench,Extra Hard,granite3.1-dense:2b,78,88.46,19.23,17.95
+nvbench,Extra Hard,llama3.2:3b,78,88.46,30.77,28.21
+nvbench,Extra Hard,phi3.5:latest,78,62.82,14.1,10.26
+nvbench,Extra Hard,qwen2.5:3b,78,83.33,17.95,11.54
+nvbench,Hard,codegemma:7b,149,93.29,42.28,40.94
+nvbench,Hard,granite3.1-dense:2b,149,93.96,25.5,24.83
+nvbench,Hard,llama3.2:3b,149,97.32,27.52,27.52
+nvbench,Hard,phi3.5:latest,149,82.55,13.42,13.42
+nvbench,Hard,qwen2.5:3b,149,93.96,26.85,26.85
+nvbench,Medium,codegemma:7b,182,89.01,47.8,43.96
+nvbench,Medium,granite3.1-dense:2b,182,91.21,25.27,22.53
+nvbench,Medium,llama3.2:3b,182,91.76,28.02,24.18
+nvbench,Medium,phi3.5:latest,182,86.26,13.19,11.54
+nvbench,Medium,qwen2.5:3b,182,92.31,29.12,26.37
+viseval,Easy,codegemma:7b,113,95.58,34.51,34.51
+viseval,Easy,granite3.1-dense:2b,113,96.46,27.43,27.43
+viseval,Easy,llama3.2:3b,113,96.46,28.32,28.32
+viseval,Easy,phi3.5:latest,113,81.42,11.5,11.5
+viseval,Easy,qwen2.5:3b,113,96.46,20.35,20.35
+viseval,Extra Hard,codegemma:7b,57,92.98,28.07,26.32
+viseval,Extra Hard,granite3.1-dense:2b,57,91.23,21.05,21.05
+viseval,Extra Hard,llama3.2:3b,57,96.49,28.07,28.07
+viseval,Extra Hard,phi3.5:latest,57,75.44,14.04,14.04
+viseval,Extra Hard,qwen2.5:3b,57,91.23,22.81,19.3
+viseval,Hard,codegemma:7b,122,95.9,36.07,32.79
+viseval,Hard,granite3.1-dense:2b,122,99.18,19.67,18.85
+viseval,Hard,llama3.2:3b,122,97.54,22.13,22.13
+viseval,Hard,phi3.5:latest,122,86.89,10.66,8.2
+viseval,Hard,qwen2.5:3b,122,95.08,19.67,18.85
+viseval,Medium,codegemma:7b,208,96.15,36.54,35.58
+viseval,Medium,granite3.1-dense:2b,208,97.12,25.0,24.04
+viseval,Medium,llama3.2:3b,208,97.12,24.04,24.04
+viseval,Medium,phi3.5:latest,208,85.1,14.42,13.94
+viseval,Medium,qwen2.5:3b,208,97.6,23.08,23.08

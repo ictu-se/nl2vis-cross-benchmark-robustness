@@ -1,0 +1,4 @@
+{
+  "benchmarks": 7,
+  "output": "results\\benchmark_inventory.csv"
+}

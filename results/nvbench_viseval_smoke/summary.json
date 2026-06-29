@@ -1,0 +1,11 @@
+{
+  "models": [
+    "qwen2.5:3b",
+    "llama3.2:3b",
+    "phi3.5:latest",
+    "deepseek-r1:1.5b",
+    "codegemma:7b"
+  ],
+  "sample_size_per_benchmark": 20,
+  "rows": 200
+}

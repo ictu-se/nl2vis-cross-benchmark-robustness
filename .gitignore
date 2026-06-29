@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime logs
+*.log
+tmp/
+
+# Manuscript artifacts must not be uploaded in this repo.
+manuscript_latex/
+manuscript_tvcg/
+template_tvcg/
+*.pdf
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

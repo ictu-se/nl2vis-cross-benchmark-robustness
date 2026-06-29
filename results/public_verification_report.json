@@ -1,0 +1,116 @@
+{
+  "ok": true,
+  "checks": 20,
+  "failed": [],
+  "report": [
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "README.md"
+    },
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "requirements.txt"
+    },
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "config/experiment_config.json"
+    },
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "tables/benchmark_coverage_and_score.csv"
+    },
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "tables/error_type_by_benchmark.csv"
+    },
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "tables/relational_model_chart_field_gap.csv"
+    },
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "tables/schema_ablation_delta_by_benchmark.csv"
+    },
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "figures/error_type_by_benchmark_heatmap.png"
+    },
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "figures/relational_chart_vs_field_gap.png"
+    },
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "figures/schema_ablation_field_delta.png"
+    },
+    {
+      "check": "required_file",
+      "ok": true,
+      "path": "figures/relational_failure_morphology_by_cue.png"
+    },
+    {
+      "check": "expected_rows",
+      "ok": true,
+      "path": "results/nvbench_viseval_scaled500_20260628/outputs.jsonl",
+      "expected": 5000,
+      "actual": 5000
+    },
+    {
+      "check": "expected_rows",
+      "ok": true,
+      "path": "results/nvbench_viseval_candidate_ablation100_20260628/outputs.jsonl",
+      "expected": 1000,
+      "actual": 1000
+    },
+    {
+      "check": "expected_rows",
+      "ok": true,
+      "path": "results/unified_model_metrics.csv",
+      "expected": 26,
+      "actual": 26
+    },
+    {
+      "check": "expected_rows",
+      "ok": true,
+      "path": "results/unified_error_taxonomy.csv",
+      "expected": 86,
+      "actual": 86
+    },
+    {
+      "check": "no_manuscript_artifacts",
+      "ok": true,
+      "found": [],
+      "count": 0
+    },
+    {
+      "check": "claim_nvbench_wrong_field",
+      "ok": true,
+      "actual": 69.72
+    },
+    {
+      "check": "claim_viseval_wrong_field",
+      "ok": true,
+      "actual": 74.36
+    },
+    {
+      "check": "claim_nvbench_schema_delta",
+      "ok": true,
+      "actual": 35.8
+    },
+    {
+      "check": "claim_viseval_schema_delta",
+      "ok": true,
+      "actual": 26.8
+    }
+  ]
+}

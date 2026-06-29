@@ -1,0 +1,24 @@
+benchmark,error_type,total_count,mean_pct,models
+FaithBench schema-diversity,invalid_json,76,12.67,2
+QuantumVisBench,wrong_filter,494,38.12,4
+QuantumVisBench,wrong_task_type,489,37.73,4
+QuantumVisBench,wrong_metric,375,28.94,4
+QuantumVisBench,wrong_chart_type,257,19.83,4
+QuantumVisBench,wrong_grouping,224,17.28,4
+QuantumVisBench,false_plot,147,11.34,4
+QuantumVisBench,over_refusal,64,4.94,4
+QuantumVisBench,invalid_json,6,0.46,4
+Temporal-statistical NL2Vis,wrong_chart_or_aggregation,2443,67.86,3
+Temporal-statistical NL2Vis,wrong_field,2394,66.5,3
+Temporal-statistical NL2Vis,wrong_task_type,1736,48.22,3
+Temporal-statistical NL2Vis,wrong_temporal_filter,1486,41.28,3
+Temporal-statistical NL2Vis,wrong_statistic,1039,28.86,3
+Temporal-statistical NL2Vis,false_plot,359,9.97,3
+Temporal-statistical NL2Vis,over_refusal,185,5.14,3
+Temporal-statistical NL2Vis,invalid_json_or_schema,98,2.72,3
+nvbench,wrong_field,1743,69.72,5
+nvbench,wrong_chart_type,206,8.24,5
+nvbench,invalid_json,48,3.2,3
+viseval,wrong_field,1859,74.36,5
+viseval,wrong_chart_type,105,4.2,5
+viseval,invalid_json,50,2.0,5

@@ -1,0 +1,48 @@
+{
+  "artifact": "cross_benchmark_nl2vis_robustness_public_reproducibility_package",
+  "manuscript_included": false,
+  "required_runs": {
+    "compact_relational_scaled500": {
+      "outputs": "results/nvbench_viseval_scaled500_20260628/outputs.jsonl",
+      "summary": "results/nvbench_viseval_scaled500_20260628/summary_by_model.csv",
+      "expected_output_rows": 5000,
+      "expected_summary_rows": 10
+    },
+    "candidate_field_ablation100": {
+      "outputs": "results/nvbench_viseval_candidate_ablation100_20260628/outputs.jsonl",
+      "summary": "results/nvbench_viseval_candidate_ablation100_20260628/summary_by_model.csv",
+      "expected_output_rows": 1000,
+      "expected_summary_rows": 10
+    }
+  },
+  "required_results": {
+    "unified_model_metrics": {
+      "path": "results/unified_model_metrics.csv",
+      "expected_rows": 26
+    },
+    "unified_error_taxonomy": {
+      "path": "results/unified_error_taxonomy.csv",
+      "expected_rows": 86
+    }
+  },
+  "required_public_artifacts": [
+    "README.md",
+    "requirements.txt",
+    "config/experiment_config.json",
+    "scripts/reproduce_all.py",
+    "scripts/verify_public_package.py",
+    "tables/error_type_by_benchmark.csv",
+    "tables/relational_model_chart_field_gap.csv",
+    "tables/schema_ablation_delta_by_benchmark.csv",
+    "figures/error_type_by_benchmark_heatmap.png",
+    "figures/relational_chart_vs_field_gap.png",
+    "figures/schema_ablation_field_delta.png",
+    "figures/relational_failure_morphology_by_cue.png"
+  ],
+  "forbidden_artifacts": [
+    "manuscript_latex",
+    "manuscript_tvcg",
+    "template_tvcg",
+    "main.pdf"
+  ]
+}

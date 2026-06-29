@@ -1,0 +1,6 @@
+benchmark,domain,models,families,evaluated_rows,mean_primary_score_pct
+FaithBench schema-diversity,multilingual faithfulness,5,5,1500,83.58
+QuantumVisBench,quantum software engineering,4,1,1296,34.72
+Temporal-statistical NL2Vis,temporal/statistical intent,7,6,4200,5.95
+nvbench,relational NL2Vis,5,5,2500,26.32
+viseval,relational NL2Vis,5,5,2500,22.96

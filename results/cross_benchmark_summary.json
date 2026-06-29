@@ -1,0 +1,24 @@
+{
+  "model_metric_rows": 26,
+  "error_taxonomy_rows": 86,
+  "benchmarks": {
+    "FaithBench schema-diversity": 5,
+    "QuantumVisBench": 4,
+    "Temporal-statistical NL2Vis": 7,
+    "nvbench": 5,
+    "viseval": 5
+  },
+  "families": {
+    "DeepSeek": 1,
+    "Gemma": 4,
+    "Granite": 3,
+    "Llama": 4,
+    "Mistral": 1,
+    "Phi": 4,
+    "Qwen": 9
+  },
+  "outputs": [
+    "results/unified_model_metrics.csv",
+    "results/unified_error_taxonomy.csv"
+  ]
+}

@@ -1,0 +1,8 @@
+benchmark,path,exists,jsonl_files,json_files,csv_files,tex_files,notes
+faithbench_current,data_benchmarks/benchmark,True,226,5360,1243,0,Candidate NL2Vis benchmark or output source.
+nvbench,data_benchmarks/datasets/nvBench,True,0,21,60,0,Candidate NL2Vis benchmark or output source.
+viseval,data_benchmarks/datasets/VisEval,True,0,5,876,0,Candidate NL2Vis benchmark or output source.
+vinl2vis_archive,archive/vinl2vis_old_versions_20260619/huggingface/vinl2vis-faithbench,True,14,5039,792,0,Candidate NL2Vis benchmark or output source.
+temporal_paper08,manuscripts/08_temporal_statistical_intent_nl2vis,True,24,19,49,4,Candidate NL2Vis benchmark or output source.
+temporal_sft_paper09,manuscripts/09_finetuned_temporal_intent_planner_nl2vis,True,132,101,57,13,Candidate NL2Vis benchmark or output source.
+quantumvisbench_paper10,manuscripts/10_quantumvisbench_qse_nl2vis,True,69,54,92,1,Candidate NL2Vis benchmark or output source.

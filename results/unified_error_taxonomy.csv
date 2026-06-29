@@ -1,0 +1,87 @@
+benchmark,model,family,n,error_type,count,pct
+FaithBench schema-diversity,gemma3:4b,Gemma,300,invalid_json,30,10.0
+FaithBench schema-diversity,phi3:mini,Phi,300,invalid_json,46,15.333
+Temporal-statistical NL2Vis,codegemma:7b,Gemma,1200,invalid_json_or_schema,46,3.833
+Temporal-statistical NL2Vis,codegemma:7b,Gemma,1200,false_plot,208,17.333
+Temporal-statistical NL2Vis,codegemma:7b,Gemma,1200,over_refusal,0,0.0
+Temporal-statistical NL2Vis,codegemma:7b,Gemma,1200,wrong_task_type,552,46.0
+Temporal-statistical NL2Vis,codegemma:7b,Gemma,1200,wrong_field,598,49.833
+Temporal-statistical NL2Vis,codegemma:7b,Gemma,1200,wrong_temporal_filter,480,40.0
+Temporal-statistical NL2Vis,codegemma:7b,Gemma,1200,wrong_statistic,378,31.5
+Temporal-statistical NL2Vis,codegemma:7b,Gemma,1200,wrong_chart_or_aggregation,890,74.167
+Temporal-statistical NL2Vis,llama3.2:3b,Llama,1200,invalid_json_or_schema,6,0.5
+Temporal-statistical NL2Vis,llama3.2:3b,Llama,1200,false_plot,151,12.583
+Temporal-statistical NL2Vis,llama3.2:3b,Llama,1200,over_refusal,0,0.0
+Temporal-statistical NL2Vis,llama3.2:3b,Llama,1200,wrong_task_type,708,59.0
+Temporal-statistical NL2Vis,llama3.2:3b,Llama,1200,wrong_field,1042,86.833
+Temporal-statistical NL2Vis,llama3.2:3b,Llama,1200,wrong_temporal_filter,619,51.583
+Temporal-statistical NL2Vis,llama3.2:3b,Llama,1200,wrong_statistic,525,43.75
+Temporal-statistical NL2Vis,llama3.2:3b,Llama,1200,wrong_chart_or_aggregation,948,79.0
+Temporal-statistical NL2Vis,mistral-small:24b,Mistral,1200,invalid_json_or_schema,46,3.833
+Temporal-statistical NL2Vis,mistral-small:24b,Mistral,1200,false_plot,0,0.0
+Temporal-statistical NL2Vis,mistral-small:24b,Mistral,1200,over_refusal,185,15.417
+Temporal-statistical NL2Vis,mistral-small:24b,Mistral,1200,wrong_task_type,476,39.667
+Temporal-statistical NL2Vis,mistral-small:24b,Mistral,1200,wrong_field,754,62.833
+Temporal-statistical NL2Vis,mistral-small:24b,Mistral,1200,wrong_temporal_filter,387,32.25
+Temporal-statistical NL2Vis,mistral-small:24b,Mistral,1200,wrong_statistic,136,11.333
+Temporal-statistical NL2Vis,mistral-small:24b,Mistral,1200,wrong_chart_or_aggregation,605,50.417
+QuantumVisBench,qwen2.5-coder:7b,Qwen,324,invalid_json,4,1.235
+QuantumVisBench,qwen2.5-coder:7b,Qwen,324,false_plot,27,8.333
+QuantumVisBench,qwen2.5-coder:7b,Qwen,324,over_refusal,40,12.346
+QuantumVisBench,qwen2.5-coder:7b,Qwen,324,wrong_task_type,115,35.494
+QuantumVisBench,qwen2.5-coder:7b,Qwen,324,wrong_metric,83,25.617
+QuantumVisBench,qwen2.5-coder:7b,Qwen,324,wrong_grouping,51,15.741
+QuantumVisBench,qwen2.5-coder:7b,Qwen,324,wrong_chart_type,71,21.914
+QuantumVisBench,qwen2.5-coder:7b,Qwen,324,wrong_filter,132,40.741
+QuantumVisBench,qwen2.5:7b,Qwen,324,invalid_json,2,0.617
+QuantumVisBench,qwen2.5:7b,Qwen,324,false_plot,44,13.58
+QuantumVisBench,qwen2.5:7b,Qwen,324,over_refusal,9,2.778
+QuantumVisBench,qwen2.5:7b,Qwen,324,wrong_task_type,162,50.0
+QuantumVisBench,qwen2.5:7b,Qwen,324,wrong_metric,102,31.481
+QuantumVisBench,qwen2.5:7b,Qwen,324,wrong_grouping,40,12.346
+QuantumVisBench,qwen2.5:7b,Qwen,324,wrong_chart_type,77,23.765
+QuantumVisBench,qwen2.5:7b,Qwen,324,wrong_filter,122,37.654
+QuantumVisBench,qwen3:14b,Qwen,324,invalid_json,0,0.0
+QuantumVisBench,qwen3:14b,Qwen,324,false_plot,13,4.012
+QuantumVisBench,qwen3:14b,Qwen,324,over_refusal,4,1.235
+QuantumVisBench,qwen3:14b,Qwen,324,wrong_task_type,69,21.296
+QuantumVisBench,qwen3:14b,Qwen,324,wrong_metric,89,27.469
+QuantumVisBench,qwen3:14b,Qwen,324,wrong_grouping,84,25.926
+QuantumVisBench,qwen3:14b,Qwen,324,wrong_chart_type,17,5.247
+QuantumVisBench,qwen3:14b,Qwen,324,wrong_filter,112,34.568
+QuantumVisBench,qwen3:8b,Qwen,324,invalid_json,0,0.0
+QuantumVisBench,qwen3:8b,Qwen,324,false_plot,63,19.444
+QuantumVisBench,qwen3:8b,Qwen,324,over_refusal,11,3.395
+QuantumVisBench,qwen3:8b,Qwen,324,wrong_task_type,143,44.136
+QuantumVisBench,qwen3:8b,Qwen,324,wrong_metric,101,31.173
+QuantumVisBench,qwen3:8b,Qwen,324,wrong_grouping,49,15.123
+QuantumVisBench,qwen3:8b,Qwen,324,wrong_chart_type,92,28.395
+QuantumVisBench,qwen3:8b,Qwen,324,wrong_filter,128,39.506
+nvbench,qwen2.5:3b,Qwen,500,wrong_field,372,74.4
+nvbench,qwen2.5:3b,Qwen,500,wrong_chart_type,40,8.0
+viseval,qwen2.5:3b,Qwen,500,wrong_field,391,78.2
+viseval,qwen2.5:3b,Qwen,500,wrong_chart_type,19,3.8
+viseval,qwen2.5:3b,Qwen,500,invalid_json,1,0.2
+nvbench,llama3.2:3b,Llama,500,wrong_field,342,68.4
+nvbench,llama3.2:3b,Llama,500,wrong_chart_type,29,5.8
+nvbench,llama3.2:3b,Llama,500,invalid_json,4,0.8
+viseval,llama3.2:3b,Llama,500,wrong_field,372,74.4
+viseval,llama3.2:3b,Llama,500,wrong_chart_type,12,2.4
+viseval,llama3.2:3b,Llama,500,invalid_json,3,0.6
+nvbench,phi3.5:latest,Phi,500,wrong_field,384,76.8
+nvbench,phi3.5:latest,Phi,500,wrong_chart_type,55,11.0
+nvbench,phi3.5:latest,Phi,500,invalid_json,41,8.2
+viseval,phi3.5:latest,Phi,500,wrong_field,392,78.4
+viseval,phi3.5:latest,Phi,500,wrong_chart_type,38,7.6
+viseval,phi3.5:latest,Phi,500,invalid_json,44,8.8
+nvbench,codegemma:7b,Gemma,500,wrong_field,272,54.4
+nvbench,codegemma:7b,Gemma,500,wrong_chart_type,47,9.4
+viseval,codegemma:7b,Gemma,500,wrong_field,324,64.8
+viseval,codegemma:7b,Gemma,500,wrong_chart_type,21,4.2
+viseval,codegemma:7b,Gemma,500,invalid_json,1,0.2
+nvbench,granite3.1-dense:2b,Granite,500,wrong_field,373,74.6
+nvbench,granite3.1-dense:2b,Granite,500,wrong_chart_type,35,7.0
+nvbench,granite3.1-dense:2b,Granite,500,invalid_json,3,0.6
+viseval,granite3.1-dense:2b,Granite,500,wrong_field,380,76.0
+viseval,granite3.1-dense:2b,Granite,500,wrong_chart_type,15,3.0
+viseval,granite3.1-dense:2b,Granite,500,invalid_json,1,0.2
